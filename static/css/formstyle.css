@@ -1,0 +1,80 @@
+/* Base Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Form Container Card */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Grouping Labels and Inputs together */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 600;
+    color: #333333;
+}
+
+/* Inputs styling */
+form input {
+    outline: none;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 16px;
+    transition: border-color 0.2s;
+}
+
+form input:focus {
+    border-color: #16d311; 
+}
+
+/* Button Styling */
+button.button {
+    outline: none;
+    border: none;
+    cursor: pointer;
+    background-color: #16d311; 
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    padding: 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+button.button:hover {
+    background-color: #12b00e; 
+}
+
+/*Text styling */
+.result-text {
+    margin-top: 10px;
+    padding: 12px;
+    background-color: #e8fcdb;
+    border-left: 4px solid #16d311;
+    color: #1e5e1a;
+    border-radius: 4px;
+    text-align: center;
+}

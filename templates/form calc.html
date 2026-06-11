@@ -1,0 +1,38 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/formstyle.css') }}" media="all" />
+    <title>Form Calculator</title>
+</head>
+<body>
+    <form action="/form" method="POST" accept-charset="utf-8">
+        
+        <div class="form-group">
+            <label for="num1">Number 1</label>
+            <input type="number" name="num1" id="num1" placeholder="Enter first number" required />
+        </div>
+
+        <div class="form-group">
+            <label for="num2">Number 2</label>
+            <input type="number" name="num2" id="num2" placeholder="Enter second number" required />
+        </div>
+        <div class="form-group">
+    <label for="op">Operation</label>
+    <select name="op" id="op" required style="padding: 10px; border-radius: 6px; border: 1px solid #ccc;">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="x">x</option>
+        <option value="÷">÷</option>
+    </select>
+</div>
+
+
+        <button class="button" type="submit">Calculate</button>
+        
+        {% if result %}
+        <p class="result-text">Result: <strong>{{ result }}</strong></p>
+        {% endif %}
+    </form>
+</body>
+</html>
